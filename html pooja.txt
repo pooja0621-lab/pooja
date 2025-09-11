@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Visual Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="portfolio-header">
+    <h1>Pooja's Portfolio</h1>
+    <p>Web Developer & Designer</p>
+  </header>
+  <main class="portfolio-main">
+    <section class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=400&q=80" alt="Project 1">
+        <div class="item-info">
+          <h2>Project One</h2>
+          <p>Landing Page Design</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Project 2">
+        <div class="item-info">
+          <h2>Project Two</h2>
+          <p>Portfolio Website</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Project 3">
+        <div class="item-info">
+          <h2>Project Three</h2>
+          <p>Dashboard UI</p>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80" alt="Project 4">
+        <div class="item-info">
+          <h2>Project Four</h2>
+          <p>Mobile App Design</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <p>&copy; 2025 Pooja | All rights reserved.</p>
+  </footer>
+</body>
+</html>
